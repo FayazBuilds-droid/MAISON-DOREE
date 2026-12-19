@@ -17,7 +17,7 @@ export interface CinemaScene {
 const CINEMA_SCENES: CinemaScene[] = [
   {
     id: 'flour',
-    image: '/images/cinema-flour.jpg',
+    image: 'images/cinema-flour.jpg',
     code: 'ACT I · 04:00 AM',
     eyebrow: 'Stone-Milled T65 Wheat',
     title: 'Before Dawn,',
@@ -29,7 +29,7 @@ const CINEMA_SCENES: CinemaScene[] = [
   },
   {
     id: 'lamination',
-    image: '/images/cinema-lamination.jpg',
+    image: 'images/cinema-lamination.jpg',
     code: 'ACT II · 04:35 AM',
     eyebrow: '84% AOP Normandy Butter',
     title: 'Twenty-Seven',
@@ -41,7 +41,7 @@ const CINEMA_SCENES: CinemaScene[] = [
   },
   {
     id: 'oven',
-    image: '/images/cinema-oven.jpg',
+    image: 'images/cinema-oven.jpg',
     code: 'ACT III · 05:50 AM',
     eyebrow: 'Lava-Stone Deck Hearth',
     title: 'Rise in',
@@ -53,7 +53,7 @@ const CINEMA_SCENES: CinemaScene[] = [
   },
   {
     id: 'hero',
-    image: '/images/hero-croissant.jpg',
+    image: 'images/hero-croissant.jpg',
     code: 'ACT IV · 06:15 AM',
     eyebrow: 'Maison Dorée Signature',
     title: 'Sculpted in',
@@ -65,7 +65,7 @@ const CINEMA_SCENES: CinemaScene[] = [
   },
   {
     id: 'break',
-    image: '/images/cinema-break.jpg',
+    image: 'images/cinema-break.jpg',
     code: 'ACT V · 06:30 AM',
     eyebrow: 'High-Speed Crumb Study',
     title: 'Hear the',
@@ -77,7 +77,7 @@ const CINEMA_SCENES: CinemaScene[] = [
   },
   {
     id: 'sourdough',
-    image: '/images/sourdough-boule.jpg',
+    image: 'images/sourdough-boule.jpg',
     code: 'ACT VI · 07:00 AM',
     eyebrow: '12-Year Wild Rye Levain',
     title: 'Thirty-Six Hours',
@@ -89,7 +89,7 @@ const CINEMA_SCENES: CinemaScene[] = [
   },
   {
     id: 'brioche',
-    image: '/images/cardamom-brioche.jpg',
+    image: 'images/cardamom-brioche.jpg',
     code: 'ACT VII · 07:30 AM',
     eyebrow: 'Freshly Crushed Green Pods',
     title: 'Braided in',
@@ -101,7 +101,7 @@ const CINEMA_SCENES: CinemaScene[] = [
   },
   {
     id: 'pistachio',
-    image: '/images/pistachio-paris-brest.jpg',
+    image: 'images/pistachio-paris-brest.jpg',
     code: 'ACT VIII · 09:30 AM',
     eyebrow: 'Sicilian Bronte Praline',
     title: 'Velvet Green',
@@ -113,7 +113,7 @@ const CINEMA_SCENES: CinemaScene[] = [
   },
   {
     id: 'tart',
-    image: '/images/raspberry-tart.jpg',
+    image: 'images/raspberry-tart.jpg',
     code: 'ACT IX · 11:00 AM',
     eyebrow: '72% Valrhona · 24k Gold',
     title: 'Dark Cacao,',
@@ -125,7 +125,7 @@ const CINEMA_SCENES: CinemaScene[] = [
   },
   {
     id: 'giftbox',
-    image: '/images/gift-box.jpg',
+    image: 'images/gift-box.jpg',
     code: 'FINALE · DAWN COURIER',
     eyebrow: 'The Morning Ritual Box',
     title: 'Sealed Warm,',

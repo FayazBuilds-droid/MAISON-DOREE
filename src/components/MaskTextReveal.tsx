@@ -35,7 +35,7 @@ export function MaskTextReveal() {
       <div className="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center">
         {/* Background Full-Bleed Image revealed as text zooms past */}
         <img
-          src="/images/cinema-break.jpg"
+          src="images/cinema-break.jpg"
           alt="Golden flaky croissant pulled apart"
           className="absolute inset-0 w-full h-full object-cover pointer-events-none"
           style={{
@@ -78,7 +78,7 @@ export function MaskTextReveal() {
               </clipPath>
             </defs>
             <image
-              href="/images/cinema-break.jpg"
+              href="images/cinema-break.jpg"
               x={-80 + p * 80}
               y={-40 + p * 35}
               width="1360"

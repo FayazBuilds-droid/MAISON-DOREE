@@ -103,7 +103,7 @@ export function Hero({ onExplore, onOrderBox }: HeroProps) {
         <div className="absolute inset-0 z-0">
           <img
             ref={bgImageRef}
-            src="/images/hero-croissant.jpg"
+            src="images/hero-croissant.jpg"
             alt="Floating golden French butter croissant dusted with flour"
             className="w-full h-full object-cover object-center sm:object-[68%_center] will-change-transform brightness-[0.82]"
           />

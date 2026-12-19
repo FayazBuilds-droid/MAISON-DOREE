@@ -26,7 +26,7 @@ export function ImpactStack() {
     >
       {/* Parallax Backlit Bakery Photo */}
       <img
-        src="/images/cinema-oven.jpg"
+        src="images/cinema-oven.jpg"
         alt="Golden croissants glowing inside stone oven"
         className="absolute inset-0 w-full h-full object-cover opacity-55 will-change-transform"
         style={{
